@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+
+    <title>Simple FAQ | devChallenges.io</title>
+
+    <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        font-family: Arial, Helvetica, sans-serif;
+       }
+       header{
+        text-align: center;
+        height: 30vh;
+        background-color: #f8f8f8;
+       }
+      header>h2{
+        padding-top: 60px;
+        padding-bottom: 15px;
+      }
+      main{
+        text-align: left;
+        background-color: #f0f0f0;
+      }
+      .section1 {
+  max-width: 700px;  /* restrict width */
+  margin: 0 auto;    /* center container */
+}
+      .section1>h2{
+        padding-top: 50px;
+        text-align: center;
+        padding-right: 22%;
+        }
+      .section1>p{
+        padding-top: 30px;
+        padding-bottom: 30px;
+        text-align: left;
+        padding-left:17% ;
+      }
+      .section1>ol{
+        text-align: left;
+        padding-left: 20%;
+      }
+      .section1>ol>li{
+        padding-bottom:10px;
+        }
+        .section2{
+          max-width: 700px;  /* restrict width */
+          margin: 0 auto;    /* center container */
+       }
+       .section2>h2{ padding-top: 50px;
+        text-align: center;
+        padding-right: 22%;
+        }
+      
+     
+       .section2>p{
+        padding-top: 30px;
+        padding-bottom: 30px;
+        text-align: left;
+        padding-left:17% ;
+      }
+      .section2>ul{
+        text-align: left;
+        padding-left: 20%;
+      }
+       .section2>ul>li{
+        padding-bottom:10px;
+        }
+      .author-info {
+        font-size: 14px;
+        text-align: center;
+        margin-top: 16px;
+        color: rgb(55, 65, 81);
+      }
+      .author-info a,
+.section1 > ol > li a,
+.section1>p a,
+.section2>p a{
+  text-decoration: none;
+}
+      
+   @media(max-width:450px){
+   .section1>h2 {
+    align-items: center;
+    padding-top:50px;
+    padding-right:10%;
+    padding-left: 10%;
+    }
+    .section1>p{
+        padding-left:10% ;
+        padding-right: 10%;
+      }
+      .section1>ol{
+        padding-left: 14%;
+        }
+      .section2>h2{
+    align-items: center;
+    padding-top:50px;
+    padding-right:10%;
+    padding-left: 10%;
+    }
+    .section2>p{
+        padding-left:10%;
+      }
+      .section2>ul{
+        padding-left: 14%;
+        }
+
+   }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h2> Frequently Asked Questions</h2>
+      <p>Browse through the most frequently asked questions</p>
+    </header>
+    <main>
+      <div class="section1">
+        <h2>How can I track my order?</h2>
+        <p>You can track your order using the following steps</p>
+        <ol>
+          <li>Go to the Order <a href="#">Tracking page.</a> </li>
+          <li>Enter your order number and email address.</li>
+          <li>Click on the Track Order button to view the current status of your shipment.</li>
+        </ol>
+        <p>If you encounter any issues, please visit our <a href="#">Help Center.</a> </p>
+        <hr>
+      </div>
+      <div class="section2">
+        <h2> What is your return policy?</h2>
+        <p>We offer a 30-day return policy on most items. Here are some key points</p>
+        <ul>
+          <li><strong> Items must be in original condition</strong>Unworn, unused, and unwashed.</li>
+          <li><strong>Include original packaging and tags</strong> All items should be returned with their original packaging and tags.</li>
+          <li><strong>Proof of purchase</strong>  A receipt or proof of purchase is required.</li>
+        </ul>
+        <p>For more detailed information, read our full <a href="">Return Policy.</a></p>
+      </div>
+      <div class="author-info">
+      Coded by <a href="#">Safwan Haidar</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank"
+        >devChallenges.io</a
+      >.
+    </div>
+    </main>
+    
+  </body>
+</html>
